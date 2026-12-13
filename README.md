@@ -7,9 +7,9 @@ CTeSP Tecnologias e Programação de Sistemas de Informação · Universidade Po
 
 | Elemento | Número de aluno | GitHub | Destino |
 |---|---|---|---|
-| Francisco [nome completo a confirmar] | [preencher] | FranciscoMicaelo | VM01 |
-| Miguel [nome completo a confirmar] | [confirmar: 27093] | 27093-Miguel | VM02 |
-| Diego [nome completo a confirmar] | [confirmar: 27099] | 27099-Diego | VM03 |
+| Francisco  | 27100 | FranciscoMicaelo | VM01 |
+| Miguel  | 27093 | 27093-Miguel | VM02 |
+| Diego | 27099 | 27099-Diego | VM03 |
 
 Os números sugeridos correspondem aos identificadores das contas GitHub e devem ser confirmados. Os campos entre parênteses retos devem ser preenchidos antes da entrega.
 
