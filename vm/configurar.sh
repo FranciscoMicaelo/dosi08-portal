@@ -25,7 +25,7 @@ chmod 600 "$destino/imagem"
 # Reaplicar a rede a uma publicação existente, conservando a imagem em serviço.
 contentor=$(docker ps -q --filter label=com.docker.compose.project=dosi08 --filter label=com.docker.compose.service=portal)
 if [ -n "$contentor" ]; then
-  referencia=$(docker inspect --format '{{.Config.Image}}' "$contentor")
+  referencia=$(docker inspect --format '{{.Image}}' "$contentor")
   IMAGEM_PORTAL="$referencia" docker compose -p dosi08 -f "$destino/compose.vm.yaml" up -d --force-recreate --wait --wait-timeout 60
 fi
 

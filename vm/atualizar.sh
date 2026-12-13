@@ -25,7 +25,7 @@ if ! docker pull "$imagem:main"; then
 fi
 
 nova=$(docker image inspect --format '{{.Id}}' "$imagem:main")
-referencia=$(docker image inspect --format '{{index .RepoDigests 0}}' "$imagem:main")
+referencia="$nova"
 esperada=$(docker image inspect --format '{{index .Config.Labels "org.opencontainers.image.revision"}}' "$nova")
 if ! printf '%s\n' "$esperada" | grep -Eq '^[a-f0-9]{40}$'; then
   registar "ERRO: a imagem não identifica um commit válido."
@@ -37,7 +37,7 @@ anterior=
 referencia_anterior=
 if [ -n "$contentor" ]; then
   anterior=$(docker inspect --format '{{.Image}}' "$contentor")
-  referencia_anterior=$(docker image inspect --format '{{index .RepoDigests 0}}' "$anterior")
+  referencia_anterior="$anterior"
 fi
 
 if [ "$nova" = "$anterior" ]; then
