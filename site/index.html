@@ -1,3 +1,4 @@
+
 <!doctype html>
 <html lang="pt-PT">
 
@@ -5,28 +6,55 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Projetos da turma</title>
+
   <link rel="stylesheet" href="estilos.css">
   <script type="module" src="app.js"></script>
 </head>
 
 <body>
+
   <header>
     <p>DOSI · Laboratório de CI/CD</p>
     <h1>Projetos da turma</h1>
-    <p id="apresentacao">Um espaço para descobrir o trabalho da turma.</p>
+    <p id="apresentacao">
+      Um espaço para descobrir o trabalho da turma.
+    </p>
   </header>
+
   <main>
+
+    <!-- Estatísticas dos projetos -->
+
+    <section id="dashboard" aria-label="Estatísticas dos projetos">
+
+      <h2>Estatísticas dos projetos</h2>
+
+      <p>Total: <strong id="stat-total">0</strong></p>
+      <p>Concluídos: <strong id="stat-concluidos">0</strong></p>
+      <p>Em curso: <strong id="stat-curso">0</strong></p>
+      <p>Planeados: <strong id="stat-planeados">0</strong></p>
+
+    </section>
+
+    <!-- Adicionar projetos -->
+
     <section>
+
       <h2>Adicionar novo projeto</h2>
 
       <form id="form-projeto">
 
         <label for="titulo">Título do projeto</label>
-        <input id="titulo" type="text"
-              placeholder="Nome do projeto"
-              required minlength="3" maxlength="80">
+
+        <input id="titulo"
+               type="text"
+               placeholder="Nome do projeto"
+               required
+               minlength="3"
+               maxlength="80">
 
         <label for="categoria">Categoria</label>
+
         <select id="categoria" required>
           <option value="Web">Web</option>
           <option value="JavaScript">JavaScript</option>
@@ -36,6 +64,7 @@
         </select>
 
         <label for="estado">Estado</label>
+
         <select id="estado" required>
           <option value="Planeado">Planeado</option>
           <option value="Em curso">Em curso</option>
@@ -47,16 +76,50 @@
         <p id="mensagem-projeto" role="status"></p>
 
       </form>
+
     </section>
-    <label for="pesquisa">Pesquisar por título ou categoria</label>
-    <input id="pesquisa" type="search" placeholder="Por exemplo, agenda">
+
+    <!-- Pesquisa de projetos -->
+
+    <h2>Projetos disponíveis</h2>
+
+    <label for="pesquisa">
+      Pesquisar por título ou categoria
+    </label>
+
+    <input id="pesquisa"
+           type="search"
+           placeholder="Por exemplo, agenda">
+
+    <!-- Filtro por estado -->
+
+    <label for="filtro-estado">Filtrar por estado</label>
+
+    <select id="filtro-estado">
+      <option value="Todos">Todos</option>
+      <option value="Concluído">Concluídos</option>
+      <option value="Em curso">Em curso</option>
+      <option value="Planeado">Planeados</option>
+    </select>
+
+    <!-- Lista de projetos -->
+
     <p id="total" aria-live="polite"></p>
-    <section id="projetos" aria-label="Projetos disponíveis"></section>
-    <p id="vazio" hidden>Não foram encontrados projetos.</p>
+
+    <section id="projetos"
+             aria-label="Projetos disponíveis">
+    </section>
+
+    <p id="vazio" hidden>
+      Não foram encontrados projetos.
+    </p>
+
   </main>
+
   <footer>
     <p id="versao">Versão de desenvolvimento</p>
   </footer>
+
 </body>
 
 </html>

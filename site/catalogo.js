@@ -1,3 +1,4 @@
+
 export const projetos = [
   { titulo: 'Portefólio digital', categoria: 'Web', estado: 'Concluído' },
   { titulo: 'Agenda da turma', categoria: 'JavaScript', estado: 'Em curso' },
@@ -6,10 +7,11 @@ export const projetos = [
 
 export function filtrarProjetos(lista, termo = '') {
   const pesquisa = termo.trim().toLocaleLowerCase('pt-PT');
-  return lista.filter((projeto) => {
-    const texto = projeto.titulo + ' ' + projeto.categoria;
-    return texto.toLocaleLowerCase('pt-PT').includes(pesquisa);
-  });
+
+  return lista.filter(projeto =>
+    (projeto.titulo + ' ' + projeto.categoria)
+      .toLocaleLowerCase('pt-PT').includes(pesquisa)
+  );
 }
 
 export function contarProjetos(lista) {
@@ -34,13 +36,26 @@ export function adicionarProjeto(lista, titulo, categoria, estado) {
     throw new Error('Estado inválido.');
   }
 
-  const projeto = {
-    titulo: nome,
-    categoria: categoria,
-    estado: estado
-  };
+  const projeto = { titulo: nome, categoria, estado };
 
   lista.push(projeto);
 
   return projeto;
+}
+
+export function filtrarPorEstado(lista, estado = 'Todos') {
+  if (estado === 'Todos') {
+    return [...lista];
+  }
+
+  return lista.filter(projeto => projeto.estado === estado);
+}
+
+export function obterEstatisticas(lista) {
+  return {
+    total: lista.length,
+    concluidos: lista.filter(p => p.estado === 'Concluído').length,
+    emCurso: lista.filter(p => p.estado === 'Em curso').length,
+    planeados: lista.filter(p => p.estado === 'Planeado').length
+  };
 }
