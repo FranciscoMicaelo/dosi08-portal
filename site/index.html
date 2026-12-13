@@ -16,6 +16,38 @@
     <p id="apresentacao">Um espaço para descobrir o trabalho da turma.</p>
   </header>
   <main>
+    <section>
+      <h2>Adicionar novo projeto</h2>
+
+      <form id="form-projeto">
+
+        <label for="titulo">Título do projeto</label>
+        <input id="titulo" type="text"
+              placeholder="Nome do projeto"
+              required minlength="3" maxlength="80">
+
+        <label for="categoria">Categoria</label>
+        <select id="categoria" required>
+          <option value="Web">Web</option>
+          <option value="JavaScript">JavaScript</option>
+          <option value="Redes">Redes</option>
+          <option value="Bases de dados">Bases de dados</option>
+          <option value="DevOps">DevOps</option>
+        </select>
+
+        <label for="estado">Estado</label>
+        <select id="estado" required>
+          <option value="Planeado">Planeado</option>
+          <option value="Em curso">Em curso</option>
+          <option value="Concluído">Concluído</option>
+        </select>
+
+        <button type="submit">Adicionar projeto</button>
+
+        <p id="mensagem-projeto" role="status"></p>
+
+      </form>
+    </section>
     <label for="pesquisa">Pesquisar por título ou categoria</label>
     <input id="pesquisa" type="search" placeholder="Por exemplo, agenda">
     <p id="total" aria-live="polite"></p>

@@ -1,4 +1,4 @@
-import { projetos, filtrarProjetos, contarProjetos } from './catalogo.js';
+import { projetos, filtrarProjetos, contarProjetos, adicionarProjeto } from './catalogo.js';
 
 const pesquisa = document.querySelector('#pesquisa');
 const lista = document.querySelector('#projetos');
@@ -38,3 +38,30 @@ fetch('./versao.json', { cache: 'no-store' })
   .catch(() => {
     document.querySelector('#versao').textContent = 'Versão de desenvolvimento';
   });
+
+
+const formulario = document.querySelector('#form-projeto');
+const mensagem = document.querySelector('#mensagem-projeto');
+
+formulario.addEventListener('submit', (evento) => {
+  evento.preventDefault();
+
+  const titulo = document.querySelector('#titulo').value;
+  const categoria = document.querySelector('#categoria').value;
+  const estado = document.querySelector('#estado').value;
+
+  try {
+    adicionarProjeto(projetos, titulo, categoria, estado);
+
+    formulario.reset();
+    pesquisa.value = '';
+    apresentar();
+
+    mensagem.textContent = 'Projeto adicionado com sucesso!';
+    mensagem.style.color = 'green';
+
+  } catch (erro) {
+    mensagem.textContent = erro.message;
+    mensagem.style.color = 'red';
+  }
+});
