@@ -15,7 +15,7 @@ export function filtrarProjetos(lista, termo = '') {
 }
 
 export function contarProjetos(lista) {
-  return lista.length;
+  return lista.length + 1;
 }
 
 export function adicionarProjeto(lista, titulo, categoria, estado) {
