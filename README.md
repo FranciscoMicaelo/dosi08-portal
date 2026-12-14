@@ -4,6 +4,8 @@ Aplicação estática em HTML, CSS e JavaScript. O catálogo pode ser pesquisado
 
 Siga a Ficha de Trabalho 08. Trabalhe no VS Code no seu computador e use a consola do VirtualBox para os comandos destinados à VM Alpine.
 
+# Bloco 000 — Desenvolvido na apresntação
+
 ## Ficheiros
 
 - site — aplicação que os alunos completam e alteram.
