@@ -5,11 +5,9 @@ CTeSP Tecnologias e Programação de Sistemas de Informação · Universidade Po
 
 ## 1. Identificação do grupo
 
-| Elemento | Número de aluno | GitHub | Destino |
-|---|---|---|---|
-| Francisco  | 27100 | FranciscoMicaelo | VM01 |
-| Miguel  | 27093 | 27093-Miguel | VM02 |
-| Diego | 27099 | 27099-Diego | VM03 |
+# Bloco 000 — Desenvolvido na apresntação
+
+## Ficheiros
 
 Os números sugeridos correspondem aos identificadores das contas GitHub e devem ser confirmados. Os campos entre parênteses retos devem ser preenchidos antes da entrega.
 
