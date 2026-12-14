@@ -320,10 +320,10 @@ Todos os elementos participam na configuração do próprio destino, na colabora
 
 | Experiência | SHA inicial | SHA novo | Logs/HTTP/Actions e capturas |
 |---|---|---|---|
-| A | 5d59b9f | [preencher] | eac9500 |
-| B | eac9500 | [preencher] | 6d25baa |
-| C — falha e rollback | 6d25baa | 92c912e | PR #8 |
-| C — correção | 92c912e | 39ee065 | PR #9 |
+| A | 5d59b9f | eac9500 | [#5](https://github.com/FranciscoMicaelo/dosi08-portal/pull/5), [#6](https://github.com/FranciscoMicaelo/dosi08-portal/pull/6) | 
+| B | eac9500 | 6d25baa| [#7](https://github.com/FranciscoMicaelo/dosi08-portal/pull/7) |
+| C — falha e rollback | 6d25baa | 92c912e | [#8](https://github.com/FranciscoMicaelo/dosi08-portal/pull/8)|
+| C — correção | 92c912e | 39ee065 | [#9](https://github.com/FranciscoMicaelo/dosi08-portal/pull/9) |
 
 Os links das PRs identificam as alterações, não comprovam por si só o resultado nas VMs. Acrescentar saídas e datas reais em `registo.md` ou numa pasta de evidências.
 
@@ -331,9 +331,9 @@ Os links das PRs identificam as alterações, não comprovam por si só o result
 
 | VM | Aluno | Computador/arquitetura | IP e URL | SHA VS Code | SHA HTTP |
 |---|---|---|---|---|---|
-| VM01 | Francisco | 	AMD64 | IP da VM01:8088 | [preencher] | [preencher] |
-| VM02 | Miguel | 	AMD64| IP da VM02:8088 | [preencher] |
-| VM03 | Diego | Mac ARM64 (confirmar `uname -m`) | IP da VM03:8088 | [preencher] | [preencher] |
+| VM01 | Francisco | 	AMD64 | IP da VM01:8088 | 	Resultado do Git | Resultado do curl |
+| VM02 | Miguel | 	AMD64| IP da VM02:8088 | 	Resultado do Git | Resultado do curl |
+| VM03 | Diego | Mac ARM64 (confirmar `uname -m`) | IP da VM03:8088 | 	Resultado do Git | Resultado do curl |
 
 No VS Code: `git rev-parse HEAD`. Na VM: `curl -fsS http://127.0.0.1:8088/versao.json`. Guardar também o IP, a página aberta no browser, os logs e a execução aprovada do GitHub Actions. A observabilidade ELK não foi incluída no âmbito do grupo.
 
