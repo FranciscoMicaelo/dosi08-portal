@@ -330,9 +330,9 @@ Os links das PRs identificam as alterações, não comprovam por si só o result
 
 | VM | Aluno | Computador/arquitetura | IP e URL | SHA VS Code | SHA HTTP |
 |---|---|---|---|---|---|
-| VM01 | Francisco | 	AMD64 | IP da VM01:8088 | 	93cf917f1fcdc8f8d6517af6d9be05bf382c4498 | Resultado do curl |
+| VM01 | Francisco | 	AMD64 | IP da VM01:8088 | 	97cf917f1fcdc8f8d6517af6d9be05bf382c9658 | Resultado do curl |
 | VM02 | Miguel | 	AMD64| IP da VM02:8088 | 	Resultado do Git | Resultado do curl |
-| VM03 | Diego | Mac ARM64 (confirmar `uname -m`) | IP da VM03:8088 | 	Resultado do Git | Resultado do curl |
+| VM03 | Diego | Mac ARM64 (confirmar `uname -m`) | IP da VM03:8088 | 	93cf917f1fcdc8f8d6517af6d9be05bf382c4498  | Resultado do curl |
 
 No VS Code: `git rev-parse HEAD`. Na VM: `curl -fsS http://127.0.0.1:8088/versao.json`. Guardar também o IP, a página aberta no browser, os logs e a execução aprovada do GitHub Actions. A observabilidade ELK não foi incluída no âmbito do grupo.
 
