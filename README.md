@@ -320,7 +320,7 @@ Todos os elementos participam na configuração do próprio destino, na colabora
 
 | Experiência | SHA inicial | SHA novo | Logs/HTTP/Actions e capturas |
 |---|---|---|---|
-| A | 5d59b9f | eac9500 | [#5](https://github.com/FranciscoMicaelo/dosi08-portal/pull/5), [#6](https://github.com/FranciscoMicaelo/dosi08-portal/pull/6) | 
+| A | 5d59b9f | ea0 | [#5](https://github.com/FranciscoMicaelo/dosi08-portal/pull/5), [#6](https://github.com/FranciscoMicaelo/dosi08-portal/pull/6) | 
 | B | eac9500 | 6d25baa| [#7](https://github.com/FranciscoMicaelo/dosi08-portal/pull/7) |
 | C — falha e rollback | 6d25baa | 92c912e | [#8](https://github.com/FranciscoMicaelo/dosi08-portal/pull/8)|
 | C — correção | 92c912e | 39ee065 | [#9](https://github.com/FranciscoMicaelo/dosi08-portal/pull/9) |
