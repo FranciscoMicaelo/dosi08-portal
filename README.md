@@ -281,17 +281,16 @@ Confirmar o SHA da versão fixada e manter a entrada cron suspensa enquanto se p
 
 Para remoção definitiva, retirar a entrada do crontab e arquivar os ficheiros e logs da instância após confirmar que já não está a executar. Não apagar imagens partilhadas nem outros projetos Docker. Para voltar a publicar, restaurar a entrada cron; se a instância tiver sido removida, executar a preparação novamente conforme necessário.
 
-### 9.4. Validação numa VM limpa (registo obrigatório antes da entrega)
+### 9.4. Validação numa VM limpa 
 
 | Verificação | Evidência real |
 |---|---|
-| VM inicialmente limpa / arquitetura | [preencher] |
-| Docker e Compose instalados | [preencher] |
-| Parâmetros de destino usados | [preencher] |
-| Primeira publicação e resposta HTTP | [preencher] |
-| Cron e atualização automática | [preencher] |
-| Fixação, recuperação e paragem | [preencher] |
-
+| VM inicialmente limpa / arquitetura | 
+| Docker e Compose instalados | 
+| Parâmetros de destino usados | 
+| Primeira publicação e resposta HTTP | 
+| Cron e atualização automática | 
+| Fixação, recuperação e paragem |
 ## 10. Contributos e colaboração
 
 | Aluno | Contributos principais | Evidências |
@@ -331,7 +330,7 @@ Os links das PRs identificam as alterações, não comprovam por si só o result
 
 | VM | Aluno | Computador/arquitetura | IP e URL | SHA VS Code | SHA HTTP |
 |---|---|---|---|---|---|
-| VM01 | Francisco | 	AMD64 | IP da VM01:8088 | 	Resultado do Git | Resultado do curl |
+| VM01 | Francisco | 	AMD64 | IP da VM01:8088 | 	93cf917f1fcdc8f8d6517af6d9be05bf382c4498 | Resultado do curl |
 | VM02 | Miguel | 	AMD64| IP da VM02:8088 | 	Resultado do Git | Resultado do curl |
 | VM03 | Diego | Mac ARM64 (confirmar `uname -m`) | IP da VM03:8088 | 	Resultado do Git | Resultado do curl |
 
